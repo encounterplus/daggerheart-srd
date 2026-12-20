@@ -6,7 +6,8 @@
     "level": 4,
     "recall": 2,
     "type": "grimoire",
-    "domain": "codex"
+    "domain": "codex",
+    "limit": "longRest"
   },
   "sources": [
     {

@@ -23,12 +23,17 @@
     "masteries": [
       {
         "name": "Limit Breaker",
-        "text": "Once per rest, you can perform an unbelievable feat of athletic prowess, such as running across water, leaping between distant rooftops, or scaling a building without needing to roll. When you do, gain a Hope and clear a Stress."
+        "text": "Once per rest, you can perform an unbelievable feat of athletic prowess, such as running across water, leaping between distant rooftops, or scaling a building without needing to roll. When you do, gain a Hope and clear a Stress.",
+        "limit": "rest"
       },
       {
         "name": "Flow State",
         "text": "You can **mark a Stress** instead of spending a Focus to shift into a different stance. Additionally, you can **spend a Focus** instead of marking a Stress to start a combo strike."
       }
+    ],
+    "art": "brawler",
+    "modules": [
+      "stances"
     ]
   },
   "sources": [

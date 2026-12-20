@@ -6,7 +6,8 @@
     "level": 2,
     "recall": 2,
     "type": "ability",
-    "domain": "grace"
+    "domain": "grace",
+    "limit": "rest"
   },
   "sources": [
     {

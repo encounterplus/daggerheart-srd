@@ -6,7 +6,8 @@
     "level": 9,
     "recall": 2,
     "type": "spell",
-    "domain": "arcana"
+    "domain": "arcana",
+    "limit": "rest"
   },
   "sources": [
     {

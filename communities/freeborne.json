@@ -7,7 +7,8 @@
     "features": [
       {
         "name": "Unbound",
-        "text": "Once per session when you roll with Fear, you can change it into a roll with Hope instead."
+        "text": "Once per session when you roll with Fear, you can change it into a roll with Hope instead.",
+        "limit": "session"
       }
     ]
   },

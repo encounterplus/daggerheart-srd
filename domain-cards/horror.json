@@ -6,7 +6,8 @@
     "level": 4,
     "recall": 2,
     "type": "spell",
-    "domain": "dread"
+    "domain": "dread",
+    "limit": "scene"
   },
   "sources": [
     {

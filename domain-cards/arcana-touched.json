@@ -6,7 +6,8 @@
     "level": 7,
     "recall": 2,
     "type": "ability",
-    "domain": "arcana"
+    "domain": "arcana",
+    "limit": "rest"
   },
   "sources": [
     {

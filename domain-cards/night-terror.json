@@ -6,7 +6,8 @@
     "level": 9,
     "recall": 2,
     "type": "spell",
-    "domain": "midnight"
+    "domain": "midnight",
+    "limit": "longRest"
   },
   "sources": [
     {

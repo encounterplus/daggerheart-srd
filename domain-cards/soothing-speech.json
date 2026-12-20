@@ -6,7 +6,8 @@
     "level": 4,
     "recall": 1,
     "type": "ability",
-    "domain": "grace"
+    "domain": "grace",
+    "downtime": true
   },
   "sources": [
     {

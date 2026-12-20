@@ -10,7 +10,8 @@
       },
       {
         "name": "Flicker Step",
-        "text": "Once per scene, you can teleport to another point you can see within Far range."
+        "text": "Once per scene, you can teleport to another point you can see within Far range.",
+        "limit": "scene"
       }
     ]
   },

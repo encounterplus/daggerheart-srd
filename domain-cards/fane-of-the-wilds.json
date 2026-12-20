@@ -6,7 +6,9 @@
     "level": 9,
     "recall": 2,
     "type": "ability",
-    "domain": "sage"
+    "domain": "sage",
+    "usesTokens": true,
+    "downtime": true
   },
   "sources": [
     {

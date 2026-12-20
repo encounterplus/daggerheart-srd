@@ -6,7 +6,8 @@
     "features": [
       {
         "name": "Corpse",
-        "text": "During a rest, you can clear Hit Points only if you have access to remains from a recently deceased creature. Describe how you use these materials to maintain your corpse."
+        "text": "During a rest, you can clear Hit Points only if you have access to remains from a recently deceased creature. Describe how you use these materials to maintain your corpse.",
+        "downtime": true
       },
       {
         "name": "Won’t Stay Dead",

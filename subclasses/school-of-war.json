@@ -34,7 +34,8 @@
         "name": "Have No Fear",
         "text": "The extra magic damage from your \"Face Your Fear\" feature increases to **3d10.**"
       }
-    ]
+    ],
+    "art": "wizard"
   },
   "sources": [
     {

@@ -6,7 +6,10 @@
     "level": 5,
     "recall": 1,
     "type": "spell",
-    "domain": "sage"
+    "domain": "sage",
+    "limit": "rest",
+    "usesTokens": true,
+    "downtime": true
   },
   "sources": [
     {

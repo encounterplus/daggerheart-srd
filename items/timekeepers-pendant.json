@@ -6,5 +6,8 @@
     {
       "name": "srd-2-0"
     }
-  ]
+  ],
+  "data": {
+    "downtime": true
+  }
 }

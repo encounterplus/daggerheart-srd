@@ -28,13 +28,15 @@
     "masteries": [
       {
         "name": "True Strike",
-        "text": "Once per long rest when you fail an attack, you can **spend a Hope** to make it a success instead."
+        "text": "Once per long rest when you fail an attack, you can **spend a Hope** to make it a success instead.",
+        "limit": "longRest"
       },
       {
         "name": "Backstab",
         "text": "Your \"Marked for Death\" feature uses **d8s** instead of d6s."
       }
-    ]
+    ],
+    "art": "assassin"
   },
   "sources": [
     {

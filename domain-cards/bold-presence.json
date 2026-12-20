@@ -6,7 +6,8 @@
     "level": 2,
     "recall": 0,
     "type": "ability",
-    "domain": "valor"
+    "domain": "valor",
+    "limit": "rest"
   },
   "sources": [
     {

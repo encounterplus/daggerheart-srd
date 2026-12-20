@@ -6,7 +6,9 @@
     "level": 2,
     "recall": 1,
     "type": "ability",
-    "domain": "bone"
+    "domain": "bone",
+    "usesTokens": true,
+    "downtime": true
   },
   "sources": [
     {

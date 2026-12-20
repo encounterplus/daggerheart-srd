@@ -6,7 +6,8 @@
     "level": 9,
     "recall": 3,
     "type": "ability",
-    "domain": "bone"
+    "domain": "bone",
+    "limit": "longRest"
   },
   "sources": [
     {

@@ -21,7 +21,8 @@
     "features": [
       {
         "name": "Bird's-Eye View",
-        "text": "You can fly at will. Once per rest while you are airborne, you can ask the GM a question about the scene below you without needing to roll. The first time a character makes a roll to act on this information, they gain advantage on the roll."
+        "text": "You can fly at will. Once per rest while you are airborne, you can ask the GM a question about the scene below you without needing to roll. The first time a character makes a roll to act on this information, they gain advantage on the roll.",
+        "limit": "rest"
       },
       {
         "name": "Hollow Bones",

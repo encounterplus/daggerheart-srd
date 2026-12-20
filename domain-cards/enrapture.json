@@ -6,7 +6,8 @@
     "level": 1,
     "recall": 0,
     "type": "spell",
-    "domain": "grace"
+    "domain": "grace",
+    "limit": "rest"
   },
   "sources": [
     {

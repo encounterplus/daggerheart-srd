@@ -6,7 +6,8 @@
     "level": 5,
     "recall": 2,
     "type": "spell",
-    "domain": "splendor"
+    "domain": "splendor",
+    "limit": "rest"
   },
   "sources": [
     {

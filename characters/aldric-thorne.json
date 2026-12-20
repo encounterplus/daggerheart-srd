@@ -49,7 +49,10 @@
         },
         {
           "name": "Combat Training",
-          "text": "You ignore burden when equipping weapons. When you deal physical damage, you gain a bonus to your damage roll equal to your level."
+          "text": "You ignore burden when equipping weapons. When you deal physical damage, you gain a bonus to your damage roll equal to your level.",
+          "effects": [
+            "ignoreBurden"
+          ]
         }
       ]
     },
@@ -64,7 +67,8 @@
         },
         {
           "name": "Battle Ritual",
-          "text": "Once per long rest, before you attempt something incredibly dangerous or face off against a foe who clearly outmatches you, describe what ritual you perform or preparations you make. When you do, clear 2 Stress and gain 2 Hope."
+          "text": "Once per long rest, before you attempt something incredibly dangerous or face off against a foe who clearly outmatches you, describe what ritual you perform or preparations you make. When you do, clear 2 Stress and gain 2 Hope.",
+          "limit": "longRest"
         }
       ],
       "specializations": [

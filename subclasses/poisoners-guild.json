@@ -8,7 +8,9 @@
     "foundations": [
       {
         "name": "Toxic Concoctions",
-        "text": "**Mark a Stress** to place **1d4+1** tokens on this card. When you make a successful weapon attack, you can spend a token to afflict the target with a poison. You know these poisons:\n\n- _Ghost Petal:_ The target becomes temporarily _Vulnerable_.\n- _Grave Spore:_ The target must also mark a Stress.\n- _Leech Weed:_ You deal an extra **1d6** damage on this attack.\n\nWhen you take a long rest, clear all unspent tokens."
+        "text": "**Mark a Stress** to place **1d4+1** tokens on this card. When you make a successful weapon attack, you can spend a token to afflict the target with a poison. You know these poisons:\n\n- _Ghost Petal:_ The target becomes temporarily _Vulnerable_.\n- _Grave Spore:_ The target must also mark a Stress.\n- _Leech Weed:_ You deal an extra **1d6** damage on this attack.\n\nWhen you take a long rest, clear all unspent tokens.",
+        "usesTokens": true,
+        "downtime": true
       }
     ],
     "specializations": [
@@ -18,7 +20,8 @@
       },
       {
         "name": "Twin Fang",
-        "text": "When you afflict a target _Marked for Death_ with a poison you know, you can spend an additional token to also inflict the effect of a second poison you know."
+        "text": "When you afflict a target _Marked for Death_ with a poison you know, you can spend an additional token to also inflict the effect of a second poison you know.",
+        "usesTokens": false
       }
     ],
     "masteries": [
@@ -30,7 +33,8 @@
         "name": "Adder's Blessing",
         "text": "You are immune to poisons and other toxins."
       }
-    ]
+    ],
+    "art": "assassin"
   },
   "sources": [
     {

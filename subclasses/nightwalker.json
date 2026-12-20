@@ -30,7 +30,8 @@
         "name": "Vanishing Act",
         "text": "**Mark a Stress** to become _Cloaked_ at any time. When _Cloaked_ from this feature, you automatically clear the _Restrained_ condition if you have it. You remain _Cloaked_ in this way until you roll with Fear or until your next rest."
       }
-    ]
+    ],
+    "art": "rogue"
   },
   "sources": [
     {

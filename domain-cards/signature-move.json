@@ -6,7 +6,8 @@
     "level": 5,
     "recall": 1,
     "type": "ability",
-    "domain": "bone"
+    "domain": "bone",
+    "limit": "rest"
   },
   "sources": [
     {

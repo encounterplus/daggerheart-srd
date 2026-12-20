@@ -14,7 +14,8 @@
     "specializations": [
       {
         "name": "Elemental Aura",
-        "text": "Once per rest while _Channeling_, you can assume an aura matching your element. The aura affects targets within Close range until your _Channeling_ ends.\n\n- _Fire:_ When an adversary marks 1 or more Hit Points, they must also mark a Stress.\n- _Earth:_ Your allies gain a +1 bonus to Strength.\n- _Water:_ When an adversary deals damage to you, you can **mark a Stress** to move them anywhere within Very Close range of where they are.\n- _Air:_ When you or an ally takes damage from an attack beyond Melee range, reduce the damage by **1d8**."
+        "text": "Once per rest while _Channeling_, you can assume an aura matching your element. The aura affects targets within Close range until your _Channeling_ ends.\n\n- _Fire:_ When an adversary marks 1 or more Hit Points, they must also mark a Stress.\n- _Earth:_ Your allies gain a +1 bonus to Strength.\n- _Water:_ When an adversary deals damage to you, you can **mark a Stress** to move them anywhere within Very Close range of where they are.\n- _Air:_ When you or an ally takes damage from an attack beyond Melee range, reduce the damage by **1d8**.",
+        "limit": "rest"
       }
     ],
     "masteries": [
@@ -22,7 +23,8 @@
         "name": "Elemental Dominion",
         "text": "You further embody your element. While _Channeling_, you gain the following benefit:\n\n- _Fire:_ You gain a +1 bonus to your Proficiency for attacks and spells that deal damage.\n- _Earth:_ When you would mark Hit Points, roll a **d6** per Hit Point marked. For each result of 6, reduce the number of Hit Points you mark by 1.\n- _Water:_ When an attack against you succeeds, you can **mark a Stress** to make the attacker temporarily _Vulnerable_.\n- _Air:_ You gain a +1 bonus to your Evasion and can fly."
       }
-    ]
+    ],
+    "art": "druid"
   },
   "sources": [
     {

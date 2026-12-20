@@ -32,9 +32,11 @@
       },
       {
         "name": "Otherworldly Ire",
-        "text": "Once per rest when you take damage, you can **spend any number of Favor** to roll that many Patron Dice and target a number of creatures within Close range equal to the highest result. Each target must mark a Hit Point."
+        "text": "Once per rest when you take damage, you can **spend any number of Favor** to roll that many Patron Dice and target a number of creatures within Close range equal to the highest result. Each target must mark a Hit Point.",
+        "limit": "rest"
       }
-    ]
+    ],
+    "art": "warlock"
   },
   "sources": [
     {

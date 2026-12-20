@@ -6,7 +6,8 @@
     "level": 5,
     "recall": 2,
     "type": "spell",
-    "domain": "codex"
+    "domain": "codex",
+    "limit": "rest"
   },
   "sources": [
     {

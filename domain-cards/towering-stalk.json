@@ -6,7 +6,8 @@
     "level": 3,
     "recall": 1,
     "type": "spell",
-    "domain": "sage"
+    "domain": "sage",
+    "limit": "rest"
   },
   "sources": [
     {

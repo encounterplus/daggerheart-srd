@@ -26,7 +26,8 @@
         "name": "Power of the Gods",
         "text": "While flying, you deal an extra **1d12** damage instead of 1d8 from your \"Wings of Light\" feature."
       }
-    ]
+    ],
+    "art": "seraph"
   },
   "sources": [
     {

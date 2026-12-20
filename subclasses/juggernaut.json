@@ -21,7 +21,8 @@
       },
       {
         "name": "Eye for an Eye",
-        "text": "Once per rest when an adversary within Melee range forces you to mark any number of Hit Points, you can **mark a Stress** to force them to mark the same number of Hit Points."
+        "text": "Once per rest when an adversary within Melee range forces you to mark any number of Hit Points, you can **mark a Stress** to force them to mark the same number of Hit Points.",
+        "limit": "rest"
       }
     ],
     "masteries": [
@@ -33,7 +34,8 @@
         "name": "Not Done Yet",
         "text": "When you take Severe damage, you can gain a Hope or clear a Stress."
       }
-    ]
+    ],
+    "art": "brawler"
   },
   "sources": [
     {

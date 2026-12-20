@@ -23,8 +23,12 @@
       },
       {
         "name": "Strange Patterns",
-        "text": "Choose a number between 1 and 12. When you roll that number on a Duality Die, gain a Hope or clear a Stress.\n\nYou can change this number when you take a long rest."
+        "text": "Choose a number between 1 and 12. When you roll that number on a Duality Die, gain a Hope or clear a Stress.\n\nYou can change this number when you take a long rest.",
+        "downtime": true
       }
+    ],
+    "modules": [
+      "strangePatterns"
     ]
   },
   "sources": [

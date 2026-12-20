@@ -6,7 +6,9 @@
     "level": 1,
     "recall": 1,
     "type": "spell",
-    "domain": "dread"
+    "domain": "dread",
+    "limit": "rest",
+    "usesTokens": true
   },
   "sources": [
     {

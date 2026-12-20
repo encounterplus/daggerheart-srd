@@ -12,13 +12,15 @@
       },
       {
         "name": "Sparing Touch",
-        "text": "Once per long rest, touch a creature and clear 2 Hit Points or 2 Stress from them."
+        "text": "Once per long rest, touch a creature and clear 2 Hit Points or 2 Stress from them.",
+        "limit": "longRest"
       }
     ],
     "specializations": [
       {
         "name": "Devout",
-        "text": "When you roll your Prayer Dice, you can roll an additional die and discard the lowest result. Additionally, you can use your \"Sparing Touch\" feature twice instead of once per long rest."
+        "text": "When you roll your Prayer Dice, you can roll an additional die and discard the lowest result. Additionally, you can use your \"Sparing Touch\" feature twice instead of once per long rest.",
+        "limit": "longRest"
       }
     ],
     "masteries": [
@@ -26,7 +28,8 @@
         "name": "Sacred Resonance",
         "text": "When you roll damage for your \"Spirit Weapon\" feature, if any of the die results match, double the value of each matching die. For example, if you roll two 5s, they count as two 10s."
       }
-    ]
+    ],
+    "art": "seraph"
   },
   "sources": [
     {

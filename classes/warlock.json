@@ -23,12 +23,16 @@
       },
       {
         "name": "Favor",
-        "text": "You start with 3 Favor. You can use a downtime move to show tribute to your patron. Describe how and gain Favor equal to your Spellcast trait. Additionally, when you succeed on an action roll with Hope, you can choose to gain a Favor instead of a Hope."
+        "text": "You start with 3 Favor. You can use a downtime move to show tribute to your patron. Describe how and gain Favor equal to your Spellcast trait. Additionally, when you succeed on an action roll with Hope, you can choose to gain a Favor instead of a Hope.",
+        "downtime": true
       },
       {
         "name": "Note",
         "text": "_The maximum Favor you can hold at one time is 6._\n\n**SPHERE OF INFLUENCE EXAMPLES**\n\nWhen building a warlock, choose their patron's sphere of influence from the list below or work with the GM to make your own.\n\n|  |  |  |\n| --- | --- | --- |\n| _Ambition_ | _Leaders_ | _Secrets_ |\n| _Artists_ | _Love_ | _Soldiers_ |\n| _Chaos_ | _Mercy_ | _Strength_ |\n| _Darkness_ | _Mischief_ | _Travelers_ |\n| _Death_ | _Nature_ | _Tricksters_ |\n| _Gamblers_ | _Protectors_ | _Truth_ |\n| _Honor_ | _Revenge_ | _War_ |\n| _Justice_ | _Scholars_ | _Wisdom_ |"
       }
+    ],
+    "modules": [
+      "patron"
     ]
   },
   "sources": [

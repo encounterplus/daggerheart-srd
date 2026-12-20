@@ -22,7 +22,8 @@
       },
       {
         "name": "Perfect Recall",
-        "text": "Once per rest, when you recall a domain card in your vault, you can reduce its Recall Cost by 1."
+        "text": "Once per rest, when you recall a domain card in your vault, you can reduce its Recall Cost by 1.",
+        "limit": "rest"
       }
     ],
     "masteries": [
@@ -34,7 +35,8 @@
         "name": "Honed Expertise",
         "text": "When you use an Experience, roll a **d6.** On a result of 5 or higher, you can use it without spending Hope."
       }
-    ]
+    ],
+    "art": "wizard"
   },
   "sources": [
     {

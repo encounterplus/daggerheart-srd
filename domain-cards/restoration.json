@@ -6,7 +6,9 @@
     "level": 6,
     "recall": 2,
     "type": "spell",
-    "domain": "splendor"
+    "domain": "splendor",
+    "usesTokens": true,
+    "downtime": true
   },
   "sources": [
     {

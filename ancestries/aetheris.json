@@ -6,11 +6,13 @@
     "features": [
       {
         "name": "Hallowed Aura",
-        "text": "Once per long rest when an ally within Close range rolls with Fear, you can change it into a roll with Hope instead."
+        "text": "Once per long rest when an ally within Close range rolls with Fear, you can change it into a roll with Hope instead.",
+        "limit": "longRest"
       },
       {
         "name": "Celestial Wings",
-        "text": "You have wings that allow you to fly. Once per scene while flying, you can **spend a Hope** instead of marking an Armor Slot."
+        "text": "You have wings that allow you to fly. Once per scene while flying, you can **spend a Hope** instead of marking an Armor Slot.",
+        "limit": "scene"
       }
     ]
   },

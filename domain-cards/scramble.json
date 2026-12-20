@@ -6,7 +6,8 @@
     "level": 3,
     "recall": 1,
     "type": "ability",
-    "domain": "blade"
+    "domain": "blade",
+    "limit": "rest"
   },
   "sources": [
     {

@@ -10,7 +10,8 @@
       },
       {
         "name": "Celestial Trance",
-        "text": "During a rest, you can drop into a trance to choose an additional downtime move."
+        "text": "During a rest, you can drop into a trance to choose an additional downtime move.",
+        "downtime": true
       }
     ]
   },

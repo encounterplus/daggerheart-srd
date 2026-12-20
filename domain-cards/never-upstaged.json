@@ -6,7 +6,8 @@
     "level": 6,
     "recall": 2,
     "type": "ability",
-    "domain": "grace"
+    "domain": "grace",
+    "usesTokens": true
   },
   "sources": [
     {
